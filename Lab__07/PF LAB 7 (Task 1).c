@@ -30,8 +30,7 @@ int main()
             sum = sum + marks[i][j];
         }
         average = sum / 3.0;
-        printf("%-25s %-10.2f\n",
-        student_names[i], average);
+        printf("%-25s %-10.2f\n", student_names[i], average);
     }
     return 0;
 }
